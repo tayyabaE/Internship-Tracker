@@ -1,0 +1,14 @@
+C:\Users\tayyabaa\source\repos\HR-part\HR-part\bin\Debug\HR-part.exe.config
+C:\Users\tayyabaa\source\repos\HR-part\HR-part\bin\Debug\HR-part.exe
+C:\Users\tayyabaa\source\repos\HR-part\HR-part\bin\Debug\HR-part.pdb
+C:\Users\tayyabaa\source\repos\HR-part\HR-part\obj\Debug\HR-part.csproj.AssemblyReference.cache
+C:\Users\tayyabaa\source\repos\HR-part\HR-part\obj\Debug\HR_part.Form1.resources
+C:\Users\tayyabaa\source\repos\HR-part\HR-part\obj\Debug\HR_part.Login_Form.resources
+C:\Users\tayyabaa\source\repos\HR-part\HR-part\obj\Debug\HR_part.Properties.Resources.resources
+C:\Users\tayyabaa\source\repos\HR-part\HR-part\obj\Debug\HR-part.csproj.GenerateResource.cache
+C:\Users\tayyabaa\source\repos\HR-part\HR-part\obj\Debug\HR-part.csproj.CoreCompileInputs.cache
+C:\Users\tayyabaa\source\repos\HR-part\HR-part\obj\Debug\HR-part.exe
+C:\Users\tayyabaa\source\repos\HR-part\HR-part\obj\Debug\HR-part.pdb
+C:\Users\tayyabaa\source\repos\HR-part\HR-part\obj\Debug\HR-part.exe.config
+C:\Users\tayyabaa\source\repos\HR-part\HR-part\obj\Debug\HR_part.CreateOfferForm.resources
+C:\Users\tayyabaa\source\repos\HR-part\HR-part\obj\Debug\HR_part.ViewApplicationForm.resources
